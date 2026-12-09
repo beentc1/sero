@@ -24,7 +24,7 @@
 html, body { margin: 0; background: var(--white); color: var(--black); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
 img { display: block; }
 p { margin: 0; }
-.cv { --cdy: 0; position: relative; width: 1920px; height: calc((21897 + var(--cdy)) * 1px); margin: 0 auto; overflow: hidden; font-family: var(--kr); font-feature-settings: var(--kf); }
+.cv { --cdy: 0; position: relative; width: 1920px; height: calc((21797 + var(--cdy)) * 1px); margin: 0 auto; overflow: hidden; font-family: var(--kr); font-feature-settings: var(--kf); }
 /* 피그마 좌표: --x --y --w --h (px). --cdy = 표지를 화면 높이(100vh)에 맞추며 늘거나 준 만큼(JS fitCanvas) — 표지 아래 모든 요소가 같이 움직인다 */
 .a { position: absolute; left: calc(var(--x) * 1px); top: calc((var(--y) + var(--cdy, 0)) * 1px); width: calc(var(--w) * 1px); height: calc(var(--h) * 1px); }
 /* 피그마처럼 글 상자를 대문자 높이~기준선으로 자른다 */
@@ -66,7 +66,7 @@ p { margin: 0; }
 /* 표지(피그마 1694:20043) */
 .cover-img { overflow: hidden; background: var(--w100); top: 0; height: calc((720 + var(--cdy)) * 1px); }
 .cover-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 13.66%; } /* 720 높이에서 피그마 크롭(위 -49.25)과 같다 */
-.meta { display: flex; flex-direction: column; font: 400 12px/1.6 var(--kr); letter-spacing: -0.36px; }
+.meta { display: flex; flex-direction: column; font: 400 14px/1.6 var(--kr); letter-spacing: -0.42px; }
 .meta .mr { display: flex; gap: 24px; align-items: flex-start; padding: 12px 0; box-shadow: inset 0 1px 0 var(--g100); }
 .meta .mr p:first-child { width: 128px; flex: none; color: var(--g300); }
 .meta .mr p:last-child { flex: 1 0 0; min-width: 1px; color: var(--black); }
@@ -335,7 +335,7 @@ sero-kit.fluid { display: inline-block; }
 <body>
 <div class="cv" id="cv">
 
-<!-- 표지(피그마 1694:20043, 1920×1080) — 표지가 끝나고 300px 뒤에 OVERVIEW -->
+<!-- 표지(피그마 1694:20043, 1920×1080) — 표지가 끝나고 200px 뒤에 OVERVIEW -->
 <div class="cover-img a" style="--x:0;--y:0;--w:1920;--h:720"><img src="img/d-cover.jpg" alt="원형 무대 위의 SERO 차량"></div>
 <div class="meta a" style="--x:60;--y:836;--w:888">
   <div class="mr"><p>Category</p><p>Interaction Design, UX/UI Design, Mobility Service</p></div>
@@ -351,45 +351,45 @@ sero-kit.fluid { display: inline-block; }
 </div>
 
 <!-- OVERVIEW -->
-<div class="stack a" style="--x:972;--y:1380;--w:450">
+<div class="stack a" style="--x:972;--y:1280;--w:450">
   <p class="tag">Overview</p>
   <p class="h-en">BRAND NEW URBAN RIDE</p>
   <p class="body">SERO는 운전자가 없는 자율주행 택시를 승객이 직접 제어할 수 있도록 돕는 서비스입니다. 차량의 상태를 보여주는 것을 넘어, 승객이 상황을 이해하고, 조작하고, 편안하게 머무르는 경험을 제공합니다.</p>
   <p class="c2">SERO is a passenger-facing control service for driverless taxis. Beyond displaying vehicle status, it helps passengers understand their surroundings, control key functions, and enjoy a comfortable ride.</p>
 </div>
-<div class="card a" style="--x:24;--y:1929;--w:1872;--h:870"><img class="crop" style="--l:0;--t:-189;--iw:1872;--ih:1248" src="img/d-interior.jpg" alt="SERO 뒷좌석과 디스플레이" loading="lazy"></div>
+<div class="card a" style="--x:24;--y:1829;--w:1872;--h:870"><img class="crop" style="--l:0;--t:-189;--iw:1872;--ih:1248" src="img/d-interior.jpg" alt="SERO 뒷좌석과 디스플레이" loading="lazy"></div>
 
 <!-- BACKGROUND -->
-<div class="stack a" style="--x:188;--y:3099;--w:450">
+<div class="stack a" style="--x:188;--y:2999;--w:450">
   <p class="tag">Background</p>
   <p class="h-kr">새로운 이동의 현실화</p>
   <p class="body">자율주행 택시는 기술 검증을 넘어, 사람들이 직접 이용하는 이동 서비스로 가까워지고 있습니다. 다양한 지역에서 실제 운행과 검증이 이어지고 있으며, 소비자 역시 새로운 자율주행 경험에 높은 관심과 이용 의향을 보이고 있습니다.</p>
   <p class="c2">Autonomous taxis are moving beyond trials and becoming real mobility services. As public interest grows, many users are also drawn to the experience of a new form of mobility itself.</p>
 </div>
-<div class="stat a" style="--x:972;--y:3099;--w:450"><div class="n"><b data-n="10" data-s="K">10K</b><svg width="40" height="42" viewBox="0 0 40 42" aria-hidden="true"><path d="M20 4v34M3 21h34" stroke="#087CFF" stroke-width="6.5"/></svg></div><p>서비스 누적 탑승객</p></div>
-<div class="stat a" style="--x:1446;--y:3099;--w:450"><div class="n"><b data-n="10">10</b><svg width="40" height="42" viewBox="0 0 40 42" aria-hidden="true"><path d="M20 4v34M3 21h34" stroke="#087CFF" stroke-width="6.5"/></svg></div><p>무사고 운영 실적</p></div>
-<div class="stat a" style="--x:972;--y:3430;--w:450"><div class="n"><b data-n="42">42</b><svg width="41.33" height="41.33" viewBox="0 0 42 42" aria-hidden="true"><g fill="none" stroke="#087CFF" stroke-width="5.5"><circle cx="10.5" cy="10.5" r="7"/><circle cx="31.5" cy="31.5" r="7"/><path d="M35 5 7 37"/></g></svg></div><p>서비스 이용 의향</p></div>
-<div class="stat a" style="--x:1446;--y:3430;--w:450"><div class="n"><b data-n="65">65</b><svg width="41.33" height="41.33" viewBox="0 0 42 42" aria-hidden="true"><g fill="none" stroke="#087CFF" stroke-width="5.5"><circle cx="10.5" cy="10.5" r="7"/><circle cx="31.5" cy="31.5" r="7"/><path d="M35 5 7 37"/></g></svg></div><p>경험에 대한 기대</p></div>
+<div class="stat a" style="--x:972;--y:2999;--w:450"><div class="n"><b data-n="10" data-s="K">10K</b><svg width="40" height="42" viewBox="0 0 40 42" aria-hidden="true"><path d="M20 4v34M3 21h34" stroke="#087CFF" stroke-width="6.5"/></svg></div><p>서비스 누적 탑승객</p></div>
+<div class="stat a" style="--x:1446;--y:2999;--w:450"><div class="n"><b data-n="10">10</b><svg width="40" height="42" viewBox="0 0 40 42" aria-hidden="true"><path d="M20 4v34M3 21h34" stroke="#087CFF" stroke-width="6.5"/></svg></div><p>무사고 운영 실적</p></div>
+<div class="stat a" style="--x:972;--y:3330;--w:450"><div class="n"><b data-n="42">42</b><svg width="41.33" height="41.33" viewBox="0 0 42 42" aria-hidden="true"><g fill="none" stroke="#087CFF" stroke-width="5.5"><circle cx="10.5" cy="10.5" r="7"/><circle cx="31.5" cy="31.5" r="7"/><path d="M35 5 7 37"/></g></svg></div><p>서비스 이용 의향</p></div>
+<div class="stat a" style="--x:1446;--y:3330;--w:450"><div class="n"><b data-n="65">65</b><svg width="41.33" height="41.33" viewBox="0 0 42 42" aria-hidden="true"><g fill="none" stroke="#087CFF" stroke-width="5.5"><circle cx="10.5" cy="10.5" r="7"/><circle cx="31.5" cy="31.5" r="7"/><path d="M35 5 7 37"/></g></svg></div><p>경험에 대한 기대</p></div>
 
 <!-- PROBLEMS -->
-<div class="stack a" style="--x:188;--y:3917;--w:450">
+<div class="stack a" style="--x:188;--y:3817;--w:450">
   <p class="tag">Problems</p>
   <p class="h-kr">여전히 남아 있는 승객의 불안</p>
 </div>
-<div class="card a" style="--x:178;--y:4029;--w:1742;--h:600;border-radius:24px 0 0 24px"><img class="crop" style="--l:0;--t:-159;--iw:1742;--ih:1161" src="img/d-crash.jpg" alt="사고로 파손된 차량" loading="lazy"></div>
-<div class="stack a" style="--x:188;--y:4679;--w:760">
+<div class="card a" style="--x:178;--y:3929;--w:1742;--h:600;border-radius:24px 0 0 24px"><img class="crop" style="--l:0;--t:-159;--iw:1742;--ih:1161" src="img/d-crash.jpg" alt="사고로 파손된 차량" loading="lazy"></div>
+<div class="stack a" style="--x:188;--y:4579;--w:760">
   <p class="body just">하지만, 소비자들은 여전히 기술에 대한 신뢰와 사고 발생 시 대응을 주요한 불안 요소로 인식하고 있습니다.<br>특히 운전자가 사라진 차량 안에서 주행 경험이 없는 승객은 직면하는 상황에 맞는 올바른 판단하기 어렵습니다.</p>
   <p class="c2">However, passengers still see trust in the technology and the response to accidents as major concerns.<br>Without a driver on board, passengers with no driving experience find it hard to judge what to do in the situations they face.</p>
 </div>
 
 <!-- PERSONA & JOURNEY MAP -->
-<div class="stack a" style="--x:188;--y:5094;--w:292">
+<div class="stack a" style="--x:188;--y:4994;--w:292">
   <p class="tag l">Persona &amp; Journey Map</p>
   <p class="h-kr">낯선 이동 안에서도,<br>익숙한 경험을 제공합니다.</p>
   <p class="body">SERO는 자율주행 택시를 이용하는 승객이 차량의 움직임을 이해하고, 필요한 기능을 직접 선택하며, 예상치 못한 상황에서도 스스로 대응할 수 있도록 설계되었습니다.</p>
   <p class="c2">SERO helps passengers understand the vehicle, control key functions, and respond to unexpected situations, giving them greater control over their journey.</p>
 </div>
-<div class="persona a" style="--x:620;--y:5084;--w:608">
+<div class="persona a" style="--x:620;--y:4984;--w:608">
   <div class="card" style="--w:608;--h:632"><img class="crop" style="--l:0;--t:-91;--iw:608;--ih:813" src="img/d-persona-minji.jpg?v=2" alt="페르소나 김민지 실루엣" loading="lazy"></div>
   <div class="profile">
     <div class="who"><p class="nm">김민지</p><p class="job">29세, IT 스타트업 브랜드 마케터</p><p class="ds">야근이 잦아 늦은 시간 택시로 귀가하며, 새로운 기술에는 익숙하지만<br>자율주행 택시의 경우, 운전자가 없는 차량의 돌발 상황이 불안하다.</p></div>
@@ -397,7 +397,7 @@ sero-kit.fluid { display: inline-block; }
     <div class="st"><p>STEP 05 ·&nbsp; 예상치 못한 정차 발생</p><p>상황 원인과 대응 방법을 알 수 없어 불안함</p></div>
   </div>
 </div>
-<div class="persona a" style="--x:1252;--y:5234;--w:608">
+<div class="persona a" style="--x:1252;--y:5134;--w:608">
   <div class="card" style="--w:608;--h:632"><img class="crop" style="--l:0;--t:-89;--iw:608;--ih:810" src="img/d-persona-junho.jpg" alt="페르소나 이준호 실루엣" loading="lazy"></div>
   <div class="profile">
     <div class="who"><p class="nm">이준호</p><p class="job">46세, 중견기업 영업팀장</p><p class="ds">외부 미팅과 이동이 많고 일정 변경이 잦아, 택시 안에서도 업무를 이어간다.<br>자율주행 택시에서도 경로와 ETA를 빠르게 파악하고, 목적지·경유지를 즉시 조정하고 싶다.</p></div>
@@ -407,46 +407,46 @@ sero-kit.fluid { display: inline-block; }
 </div>
 
 <!-- CORE VALUES -->
-<div class="card a" style="--x:60;--y:6600;--w:584;--h:583"><img class="crop" style="--l:-145;--t:0;--iw:874;--ih:583" src="img/d-value-trust.jpg" alt="" loading="lazy"></div>
-<div class="card a" style="--x:668;--y:6600;--w:584;--h:583"><img class="crop" style="--l:-145;--t:0;--iw:874;--ih:583" src="img/d-value-intuitive.jpg" alt="" loading="lazy"></div>
-<div class="stack a" style="--x:1275;--y:6610;--w:295">
+<div class="card a" style="--x:60;--y:6500;--w:584;--h:583"><img class="crop" style="--l:-145;--t:0;--iw:874;--ih:583" src="img/d-value-trust.jpg" alt="" loading="lazy"></div>
+<div class="card a" style="--x:668;--y:6500;--w:584;--h:583"><img class="crop" style="--l:-145;--t:0;--iw:874;--ih:583" src="img/d-value-intuitive.jpg" alt="" loading="lazy"></div>
+<div class="stack a" style="--x:1275;--y:6510;--w:295">
   <p class="tag l">Core Values</p>
   <p class="body just">자율주행 택시에서 승객이 더 안심하고, 쉽게 이해하며, 편안하게 이동할 수 있도록 세 가지 핵심 가치를 중심으로 경험을 설계합니다.</p>
   <p class="c2">We design around three core values to make autonomous taxi rides safer, clearer, and more comfortable.</p>
 </div>
-<p class="vlabel down a" style="--x:1276;--y:7170"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 2 10.5 10h-9Z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>COMFORTABLE</span></p>
-<div class="card a" style="--x:1276;--y:7207;--w:583.5;--h:583"><img class="crop" style="--l:0;--t:0;--iw:584;--ih:876" src="img/d-value-comfort.jpg" alt="" loading="lazy"></div>
-<div class="stack g24 a" style="--x:60;--y:7207;--w:280">
+<p class="vlabel down a" style="--x:1276;--y:7070"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 2 10.5 10h-9Z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>COMFORTABLE</span></p>
+<div class="card a" style="--x:1276;--y:7107;--w:583.5;--h:583"><img class="crop" style="--l:0;--t:0;--iw:584;--ih:876" src="img/d-value-comfort.jpg" alt="" loading="lazy"></div>
+<div class="stack g24 a" style="--x:60;--y:7107;--w:280">
   <p class="vlabel"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 2 10.5 10h-9Z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>TRUSTWORTHY</span></p>
   <p class="c1">차량이 무엇을 하고 있는지 한 번에 알 수 있어 낯선 자율주행에 대한 불확실성을 줄이는 경험을 제공합니다.</p>
   <p class="c2">Reduce uncertainty by helping passengers understand what the vehicle is doing.</p>
 </div>
-<div class="stack g24 a" style="--x:668;--y:7207;--w:280">
+<div class="stack g24 a" style="--x:668;--y:7107;--w:280">
   <p class="vlabel"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 2 10.5 10h-9Z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>INTUITIVE</span></p>
   <p class="c1">복잡한 자율주행 기술을 몰라도 차량의 상태를 이해하고 필요한 기능을 쉽게 사용할 수 있는 경험을 제공합니다.</p>
   <p class="c2">Make vehicle status and controls easy to understand without technical knowledge.</p>
 </div>
-<div class="stack g24 a" style="--x:1276;--y:7814;--w:289">
+<div class="stack g24 a" style="--x:1276;--y:7714;--w:289">
   <p class="c1">이동 자체를 단순한 ‘탑승’에서 개인화된 편의와 콘텐츠를 누리는 긍정적인 경험으로 확장합니다.</p>
   <p class="c2">Turn the ride into a personalized experience with comfort and content.</p>
 </div>
 
-<div class="card a" style="--x:24;--y:8207;--w:1872;--h:941"><img class="crop" style="--l:0;--t:-56;--iw:1872;--ih:1054" src="img/d-front.jpg" alt="SERO 정면" loading="lazy"></div>
+<div class="card a" style="--x:24;--y:8107;--w:1872;--h:941"><img class="crop" style="--l:0;--t:-56;--iw:1872;--ih:1054" src="img/d-front.jpg" alt="SERO 정면" loading="lazy"></div>
 
 <!-- BRAND -->
-<p class="ghost a" style="--x:1124;--y:9486" aria-hidden="true">Self-Driving</p>
-<p class="ghost a" style="--x:1223;--y:9601" aria-hidden="true">Taxi Control</p>
-<p class="ghost a" style="--x:1124;--y:9717" aria-hidden="true">Mobility</p>
-<p class="ghost a" style="--x:1457;--y:9832" aria-hidden="true">Service</p>
-<div class="side a" style="--x:-448;--y:9348;--w:2148;--h:790"><figure class="side-figure"><div class="side-car"><div class="side-reflect" aria-hidden="true"><i class="side-reflect-img"></i><i class="side-wheel front"></i><i class="side-wheel rear"></i></div><div class="side-body"><img src="app/assets/images/scenes/side.png" alt="SERO 측면"></div><i class="side-tire front" aria-hidden="true"></i><i class="side-tire rear" aria-hidden="true"></i><i class="side-wheel front" aria-hidden="true"></i><i class="side-wheel rear" aria-hidden="true"></i><i class="side-shade" aria-hidden="true"></i><i class="side-dim" aria-hidden="true"></i></div></figure></div>
-<div class="stack a" style="--x:1276;--y:9579;--w:443">
+<p class="ghost a" style="--x:1124;--y:9386" aria-hidden="true">Self-Driving</p>
+<p class="ghost a" style="--x:1223;--y:9501" aria-hidden="true">Taxi Control</p>
+<p class="ghost a" style="--x:1124;--y:9617" aria-hidden="true">Mobility</p>
+<p class="ghost a" style="--x:1457;--y:9732" aria-hidden="true">Service</p>
+<div class="side a" style="--x:-448;--y:9248;--w:2148;--h:790"><figure class="side-figure"><div class="side-car"><div class="side-reflect" aria-hidden="true"><i class="side-reflect-img"></i><i class="side-wheel front"></i><i class="side-wheel rear"></i></div><div class="side-body"><img src="app/assets/images/scenes/side.png" alt="SERO 측면"></div><i class="side-tire front" aria-hidden="true"></i><i class="side-tire rear" aria-hidden="true"></i><i class="side-wheel front" aria-hidden="true"></i><i class="side-wheel rear" aria-hidden="true"></i><i class="side-shade" aria-hidden="true"></i><i class="side-dim" aria-hidden="true"></i></div></figure></div>
+<div class="stack a" style="--x:1276;--y:9479;--w:443">
   <p class="brand-k">BRAND NEW URBAN RIDE</p>
   <p class="brand-n">SERO</p>
   <p class="body just">SERO의 시작은 자율주행 기술이 아니라, 그 기술을 마주하는 승객에게서 출발했습니다. 자율주행 서비스를 낯선 기술이 아닌 익숙한 이동 경험으로 바꾸는 것. 그것이 바로 SERO가 태어난 이유입니다.</p>
 </div>
 
 <!-- TYPOGRAPHY -->
-<div class="type a" style="--x:24;--y:10236;--w:1872;--h:902">
+<div class="type a" style="--x:24;--y:10136;--w:1872;--h:902">
   <div class="face"><header><p>EN</p><p>Regular / Medium / SemiBold</p></header><div class="fb"><strong>Red Hat Display</strong><p class="fd">Red Hat Display는 넓고 안정적인 비례감과 현대적인 인상을 통해<br>SERO의 미래지향적이고 기술적인 이미지를 전달합니다.</p></div></div>
   <div class="sample grad"><span class="tx" data-type="AaBbCc|SERO AI, 16:08">AaBbCc<br>SERO AI, 16:08</span></div>
   <div class="sample kr"><span class="tx" data-type="가나다라마바사|300m 앞에서 우회전해요.">가나다라마바사<br>300m 앞에서 우회전해요.</span></div>
@@ -454,41 +454,41 @@ sero-kit.fluid { display: inline-block; }
 </div>
 
 <!-- COLOR -->
-<div class="stack a" style="--x:364;--y:11438;--w:584">
+<div class="stack a" style="--x:364;--y:11338;--w:584">
   <p class="tag l" style="line-height:1.3;letter-spacing:-0.28px">Color Palette</p>
   <p class="body20">선명한 블루 컬러로 자율주행 기술이 가진 신뢰감과 정확성을 전달하는 동시에, 디지털 인터페이스에 필요한 명확하고 직관적인 인상을 형성합니다.</p>
   <p class="c2">The vivid blue conveys a sense of trust, precision, and technological clarity,<br>while creating a clear and intuitive visual identity for the digital interface.</p>
 </div>
-<div class="palette a" style="--x:0;--y:11689;--w:1920;--h:600" role="img" aria-label="SERO 컬러 팔레트">
+<div class="palette a" style="--x:0;--y:11589;--w:1920;--h:600" role="img" aria-label="SERO 컬러 팔레트">
   <div class="main"><p>SERO Blue</p><p>#087CFF</p></div>
   <div class="col"><i style="background:#F0F7FF" title="#F0F7FF"></i><i style="background:#DCEEFF" title="#DCEEFF"></i><i style="background:#B8DCFF" title="#B8DCFF"></i><i style="background:#86C2FF" title="#86C2FF"></i><i style="background:#4DA2FF" title="#4DA2FF"></i><i style="background:#006AE6" title="#006AE6"></i><i style="background:#0055BA" title="#0055BA"></i><i style="background:#004493" title="#004493"></i><i style="background:#003775" title="#003775"></i></div>
   <div class="col"><i class="lab" style="background:#15181B;color:#fff">SERO Black<span>#15181B</span></i><i class="lab" style="background:#FFFFFF;color:#15181B">SERO White<span>#FFFFFF</span></i><i style="background:#F9F9FA" title="#F9F9FA"></i><i style="background:#D8DADC" title="#D8DADC"></i><i style="background:#AFB2B5" title="#AFB2B5"></i><i style="background:#73767A" title="#73767A"></i><i style="background:#43474B" title="#43474B"></i><i style="background:#1F2328" title="#1F2328"></i></div>
 </div>
 
 <!-- DEVICE & GRID -->
-<div class="stack a" style="--x:60;--y:12629;--w:480">
+<div class="stack a" style="--x:60;--y:12529;--w:480">
   <p class="tag l" style="line-height:1.3;letter-spacing:-0.28px">Device &amp; Grid System</p>
   <p class="body20">SERO는 21인치 16:10 디스플레이를 통해 넓은 가로 공간과 충분한 세로 영역으로 정보와 인터랙션을 명확히 구분합니다. 승객이 필요한 기능을 빠르게 이해하고 사용할 수 있도록 설계합니다.</p>
   <p class="c2">SERO uses a 21-inch 16:10 display to clearly separate information and controls, allowing passengers to quickly understand and access key functions.</p>
 </div>
-<div class="dim a" style="--x:667;--y:12589;--w:1148;--h:18"><i></i><b>16</b><i></i></div>
-<div class="dim v a" style="--x:1842;--y:12636;--w:18;--h:717"><i></i><b>10</b><i></i></div>
-<div class="device a" style="--x:660;--y:12629;--w:1162;--h:731" role="img" aria-label="1920×1200, 12단 그리드, 좌우 마진 64, 거터 32, 상태 바 60, 컨트롤 바 120">
+<div class="dim a" style="--x:667;--y:12489;--w:1148;--h:18"><i></i><b>16</b><i></i></div>
+<div class="dim v a" style="--x:1842;--y:12536;--w:18;--h:717"><i></i><b>10</b><i></i></div>
+<div class="device a" style="--x:660;--y:12529;--w:1162;--h:731" role="img" aria-label="1920×1200, 12단 그리드, 좌우 마진 64, 거터 32, 상태 바 60, 컨트롤 바 120">
   <span class="col"></span><span class="col"></span><span class="col"></span><span class="col"></span><span class="col"></span><span class="col"></span><span class="col"></span><span class="col"></span><span class="col"></span><span class="col"></span><span class="col"></span><span class="col"></span><span class="marg l"></span><span class="marg r"></span>
   <div class="bar t">STATUS BAR / 60px</div><div class="bar b">CONTROL BAR / 120px</div>
 </div>
-<div class="spec-k a" style="--x:60;--y:13227"><p>차량 탑재형</p><p>디스플레이</p></div>
-<div class="spec a" style="--x:310;--y:13234;--w:230">
+<div class="spec-k a" style="--x:60;--y:13127"><p>차량 탑재형</p><p>디스플레이</p></div>
+<div class="spec a" style="--x:310;--y:13134;--w:230">
   <div><p>Width</p><p>1920px</p></div><div><p>Height</p><p>1200px</p></div><div><p>Columns</p><p>12</p></div><div><p>Margin</p><p>64px</p></div><div><p>Gutter</p><p>32px</p></div>
 </div>
 
 <!-- ICON PACK -->
-<div class="stack a" style="--x:364;--y:13660;--w:584">
+<div class="stack a" style="--x:364;--y:13560;--w:584">
   <p class="tag l" style="line-height:1.3;letter-spacing:-0.28px">Icon Pack</p>
   <p class="body20">라운드 아웃라인과 단순한 형태를 통해 차량 기능을 명확하게 구분하고, 승객이 필요한 기능을 직관적으로 인지할 수 있도록 설계했습니다.</p>
   <p class="c2">Rounded outlines and simple shapes clearly distinguish vehicle functions,<br>making key controls easy to recognize and use intuitively.</p>
 </div>
-<div class="icons a" style="--x:60;--y:13911;--w:1800;--h:450"><figure data-a="nudgeR"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><g><path class="p0" pathLength="1" d="M4.5 12h15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path class="p1" pathLength="1" d="M13.5 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+<div class="icons a" style="--x:60;--y:13811;--w:1800;--h:450"><figure data-a="nudgeR"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><g><path class="p0" pathLength="1" d="M4.5 12h15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path class="p1" pathLength="1" d="M13.5 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
 <figcaption>Arrow</figcaption></figure><figure data-a="lift"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><g><rect class="p0" pathLength="1" x="5" y="7.5" width="14" height="12.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path class="p1" pathLength="1" d="M9 7.5V5.75A1.75 1.75 0 0 1 10.75 4h2.5A1.75 1.75 0 0 1 15 5.75V7.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path class="p2" pathLength="1" d="M9.5 11.5v5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path class="p3" pathLength="1" d="M14.5 11.5v5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
 <figcaption>Bag</figcaption></figure><figure data-a="belt"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><g><circle class="p0" pathLength="1" cx="12" cy="5.75" r="2.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path class="p1" pathLength="1" d="M6 20.5v-3a6 6 0 0 1 12 0v3" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path class="p2" pathLength="1" d="M8.25 12.5 15.5 20.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
 <figcaption>Belt</figcaption></figure><figure data-a="drive"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><g><path class="p0" pathLength="1" d="M3.75 16.25v-3.3a2.5 2.5 0 0 1 .27-1.13l1.98-3.95A2.25 2.25 0 0 1 8 6.5h8a2.25 2.25 0 0 1 2 1.37l1.98 3.95c.18.35.27.74.27 1.13v3.3a1.25 1.25 0 0 1-1.25 1.25H5a1.25 1.25 0 0 1-1.25-1.25Z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path class="p1" pathLength="1" d="M4.5 11.75h15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path class="p2" pathLength="1" d="M7.25 14.5h1.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path class="p3" pathLength="1" d="M15.25 14.5h1.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path class="p4" pathLength="1" d="M6.5 17.5v1.25" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path class="p5" pathLength="1" d="M17.5 17.5v1.25" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
@@ -527,34 +527,34 @@ sero-kit.fluid { display: inline-block; }
 <figcaption>Work</figcaption></figure></div>
 
 <!-- DESIGN RESULT -->
-<p class="big a" style="--x:60;--y:14661" aria-hidden="true">Design</p>
-<p class="big r a" style="--x:930;--y:14932" aria-hidden="true">Result</p>
-<div class="card r32 a" data-live="dev-start" style="--x:24;--y:15070;--w:1872;--h:1000"><img class="crop" style="--l:0;--t:-124;--iw:1872;--ih:1248" src="img/r-start.jpg?v=487" alt="차량 디스플레이의 SERO 탑승 확인 화면" loading="lazy"></div>
-<div class="card r32 stage veil a" style="--x:24;--y:16094;--w:1084.2;--h:585"><img class="crop" style="--l:0;--t:-68;--iw:1084.2;--ih:721" src="img/d-bg-arch.jpg" alt="" loading="lazy"><sero-kit class="k-anchor" name="agent" style="width:576px"></sero-kit></div>
-<div class="card r32 a" data-live="dev-close" style="--x:1134.94;--y:16094;--w:761.06;--h:585"><img class="crop" style="--l:0.08;--t:-37.3;--iw:989.2;--ih:659.6" src="img/r-close.jpg?v=487" alt="디스플레이 클로즈업: SERO AI와 경로 지도" loading="lazy"></div>
-<div class="card r32 stage ink a" style="--x:24;--y:16703;--w:769.97;--h:523"><sero-kit class="k-glass" name="weather" style="width:384px"></sero-kit></div>
-<div class="card r32 stage a" style="--x:820.72;--y:16703;--w:1075.28;--h:523"><img class="cover" src="img/d-bg-pool.jpg" alt="" loading="lazy"><sero-kit class="k-glass" name="timeline" style="width:576px"></sero-kit></div>
-<div class="card r32 a" data-live="dev-edit" style="--x:24;--y:17250;--w:973;--h:754"><img class="crop" style="--l:-284;--t:-61.9;--iw:1541;--ih:1027.5" src="img/r-edit.jpg?v=487" alt="차량 디스플레이의 목적지 변경 화면" loading="lazy"></div>
-<div class="card r32 stage a" style="--x:1021;--y:17250;--w:875;--h:754"><sero-kit class="k-glass" name="trip" style="width:576px"></sero-kit></div>
-<div class="card r32 a" data-live="dev-cinema" style="--x:24;--y:18028;--w:1872;--h:1200"><img class="crop" style="--l:0;--t:-421;--iw:1872;--ih:2339" src="img/r-cinema.jpg?v=487" alt="차량 디스플레이의 주행 중 영상 화면" loading="lazy"></div>
+<p class="big a" style="--x:60;--y:14561" aria-hidden="true">Design</p>
+<p class="big r a" style="--x:930;--y:14832" aria-hidden="true">Result</p>
+<div class="card r32 a" data-live="dev-start" style="--x:24;--y:14970;--w:1872;--h:1000"><img class="crop" style="--l:0;--t:-124;--iw:1872;--ih:1248" src="img/r-start.jpg?v=487" alt="차량 디스플레이의 SERO 탑승 확인 화면" loading="lazy"></div>
+<div class="card r32 stage veil a" style="--x:24;--y:15994;--w:1084.2;--h:585"><img class="crop" style="--l:0;--t:-68;--iw:1084.2;--ih:721" src="img/d-bg-arch.jpg" alt="" loading="lazy"><sero-kit class="k-anchor" name="agent" style="width:576px"></sero-kit></div>
+<div class="card r32 a" data-live="dev-close" style="--x:1134.94;--y:15994;--w:761.06;--h:585"><img class="crop" style="--l:0.08;--t:-37.3;--iw:989.2;--ih:659.6" src="img/r-close.jpg?v=487" alt="디스플레이 클로즈업: SERO AI와 경로 지도" loading="lazy"></div>
+<div class="card r32 stage ink a" style="--x:24;--y:16603;--w:769.97;--h:523"><sero-kit class="k-glass" name="weather" style="width:384px"></sero-kit></div>
+<div class="card r32 stage a" style="--x:820.72;--y:16603;--w:1075.28;--h:523"><img class="cover" src="img/d-bg-pool.jpg" alt="" loading="lazy"><sero-kit class="k-glass" name="timeline" style="width:576px"></sero-kit></div>
+<div class="card r32 a" data-live="dev-edit" style="--x:24;--y:17150;--w:973;--h:754"><img class="crop" style="--l:-284;--t:-61.9;--iw:1541;--ih:1027.5" src="img/r-edit.jpg?v=487" alt="차량 디스플레이의 목적지 변경 화면" loading="lazy"></div>
+<div class="card r32 stage a" style="--x:1021;--y:17150;--w:875;--h:754"><sero-kit class="k-glass" name="trip" style="width:576px"></sero-kit></div>
+<div class="card r32 a" data-live="dev-cinema" style="--x:24;--y:17928;--w:1872;--h:1200"><img class="crop" style="--l:0;--t:-421;--iw:1872;--ih:2339" src="img/r-cinema.jpg?v=487" alt="차량 디스플레이의 주행 중 영상 화면" loading="lazy"></div>
 
 <!-- 직접 조작해 보는 프로토타입: 서비스 앱을 그대로 띄운다(목업과 달리 클릭·입력이 된다) -->
-<div class="card r32 proto a" id="proto" style="--x:36;--y:19528;--w:1408;--h:880"><div class="proto-box"><iframe title="SERO 서비스 프로토타입" data-src="app/index.html?embed#verify" allow="autoplay"></iframe></div><p class="proto-wait">프로토타입 불러오는 중…</p></div>
+<div class="card r32 proto a" id="proto" style="--x:36;--y:19428;--w:1408;--h:880"><div class="proto-box"><iframe title="SERO 서비스 프로토타입" data-src="app/index.html?embed#verify" allow="autoplay"></iframe></div><p class="proto-wait">프로토타입 불러오는 중…</p></div>
 <!-- 2026-12-08: 뒷좌석 휴대폰 — 차 프로토타입과 같은 주소라 서로 연결돼 같이 움직인다(휴대폰에서 바꿔도 차가 따라온다) -->
-<div class="proto-phone a" id="proto-phone" style="--x:1476;--y:19528;--w:408;--h:880"><div class="proto-phone-in"><iframe title="SERO 뒷좌석 휴대폰 프로토타입" data-src="sero-mobile/index.html?embed&v=487"></iframe></div></div>
-<div class="proto-head a" style="--x:24;--y:20460;--w:1872;--h:56">
+<div class="proto-phone a" id="proto-phone" style="--x:1476;--y:19428;--w:408;--h:880"><div class="proto-phone-in"><iframe title="SERO 뒷좌석 휴대폰 프로토타입" data-src="sero-mobile/index.html?embed&v=487"></iframe></div></div>
+<div class="proto-head a" style="--x:24;--y:20360;--w:1872;--h:56">
   <div class="proto-b" id="proto-jump" role="group" aria-label="장면 바로 가기"><button type="button" class="proto-btn on" data-go="verify">승객 확인</button><button type="button" class="proto-btn" data-go="start">탑승 확인</button><button type="button" class="proto-btn" data-go="driving">주행 중</button><button type="button" class="proto-btn" data-go="situation">긴급 상황</button><button type="button" class="proto-btn" data-go="arrival">도착 · 결제</button></div>
 </div>
 
 <!-- 크레딧 · 꼬리 -->
-<div class="credit a" style="--x:882;--y:20816;--w:156">
+<div class="credit a" style="--x:882;--y:20716;--w:156">
   <p>SERO</p>
   <div class="src c"><p>Interaction Design</p><p>Mobility Service</p></div>
   <div class="src c"><p>Date</p><p>2026. 09 - 2026. 12</p></div>
   <div class="src c"><p>KUAD DMD</p><p>@22061097</p></div>
   <div class="src c"><p>Image Generated by</p><p>Midjourney &amp; ChatGPT</p></div>
 </div>
-<div class="foot a" style="--x:0;--y:21597;--w:1920;--h:300">
+<div class="foot a" style="--x:0;--y:21497;--w:1920;--h:300">
   <div class="l"><p>SERO</p><div><p>BRAND NEW URBAN RIDE</p><p>도심 이동의 새로운 기준</p></div></div>
   <div class="r"><p>Self-Driving Taxi Control</p><p>Mobility Service</p></div>
 </div>
@@ -686,7 +686,7 @@ document.querySelectorAll("[data-live]").forEach((card) => {
 });
 
 // 라이브 컴포넌트: 서비스 화면 아티팩트의 실제 마크업 + 앱 CSS(섀도 DOM)
-const KIT = {"trip": {"html": "<section class=\"boarding-map card glass journey-overview\" aria-label=\"목적지와 이동 정보\"><div class=\"journey-main\"><div class=\"boarding-map-view\"><img src=\"kit/snap-trip-0.png\" class=\"live-snap\" alt=\"\" style=\"display: block; width: 576px; height: 307px; object-fit: cover;\"><\/div><div class=\"boarding-map-place\"><svg class=\"icon icon-pinFill\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path class=\"f\" fill-rule=\"evenodd\" d=\"M12 21.4s-7.1-5.6-7.1-11.4a7.1 7.1 0 0 1 14.2 0c0 5.8-7.1 11.4-7.1 11.4ZM12 7.55a2.45 2.45 0 1 0 0 4.9 2.45 2.45 0 1 0 0-4.9Z\"><\/path><\/svg><div><strong>계원예술대학교<\/strong><p>경기도 의왕시 계원대학로 66<\/p><\/div><\/div><\/div><\/section>", "w": 576, "h": 418.39, "chain": [{"tag": "div", "id": "viewport", "cls": "", "attrs": []}, {"tag": "div", "id": "device", "cls": "", "attrs": [["data-screen", "start"], ["data-visual-revision", "113"]]}, {"tag": "main", "id": "content", "cls": "", "attrs": []}, {"tag": "div", "id": "", "cls": "new-stage stage-start", "attrs": []}, {"tag": "div", "id": "", "cls": "panel-stack boarding-island", "attrs": []}], "route": {"w": 576, "h": 307, "pts": [[128, 153], [142.6, 152.1], [155.2, 151.2], [156, 151.2], [170.3, 149.9], [173.5, 150.3], [179.9, 152.6], [180.8, 152.9], [188, 155.7], [189, 156.1], [189.5, 156.2], [192.4, 156.8], [196.6, 158.4], [199.3, 159.3], [217.9, 166], [238, 172.9], [243, 174.6], [248.1, 176.3], [252.1, 177.7], [268.1, 183.1], [275.8, 185.8], [288, 189], [303.7, 194], [308.4, 195.4], [313.9, 196.4], [317.4, 196.8], [344.4, 199.2], [352.6, 200.4], [369.8, 201], [373.9, 201.2], [377.1, 201.4], [395.7, 203], [404, 203.7], [410.7, 205.3], [415.2, 206.8], [423.3, 211.2], [426.2, 212.8], [427, 211.1], [427.6, 209.4], [430.7, 201.9], [433.7, 193], [435.6, 185.7], [436.5, 180.1], [437.6, 170.9], [438.1, 166], [438.5, 162.4], [438.4, 158], [438.3, 153.3], [438.5, 142.8], [439, 140.3], [439.4, 137.7], [439.6, 134.9], [440.5, 133.1], [440.8, 132.5], [441, 132], [441.5, 129.7], [441.9, 127.5], [442, 127.1], [442.4, 125], [442.4, 124.5], [442.5, 119.9], [442.5, 119], [442, 114.1], [441.1, 112.6], [439.4, 111.4], [439.2, 110.7], [440.9, 109.2]]}}, "timeline": {"html": "<section class=\"journey-timeline card glass jt-card\" aria-label=\"이동 경로\"><ol class=\"jt\" aria-label=\"이동 경로\"><li class=\"jt-row jt-past\"><i aria-hidden=\"true\"><\/i><span class=\"jt-label\">출발<\/span><b class=\"jt-name\">인덕원역7번출구<\/b><span class=\"jt-time number\">15:58<\/span><\/li><li class=\"jt-row jt-now\"><i aria-hidden=\"true\"><\/i><span class=\"jt-label\">현재<\/span><b class=\"jt-name\">흥안대로<\/b><span class=\"jt-time number\">지금<\/span><\/li><li class=\"jt-row jt-dest\"><i aria-hidden=\"true\"><\/i><span class=\"jt-label\">목적지<\/span><b class=\"jt-name\">계원예술대학교<\/b><span class=\"jt-time number\"><\/span><\/li><\/ol><\/section>", "w": 576, "h": 205.23, "chain": [{"tag": "div", "id": "viewport", "cls": "", "attrs": []}, {"tag": "div", "id": "device", "cls": "", "attrs": [["data-screen", "driving"], ["data-visual-revision", "113"]]}, {"tag": "main", "id": "content", "cls": "", "attrs": []}, {"tag": "div", "id": "", "cls": "new-stage stage-driving", "attrs": []}, {"tag": "div", "id": "", "cls": "panel-stack journey-stack", "attrs": []}]}, "weather": {"html": "<section class=\"drive-widget drive-weather card\" data-kind=\"cloud\" data-action=\"weather-toggle\" role=\"button\" tabindex=\"0\" aria-label=\"도착지 계원예술대학교 날씨, 구름 조금 19도, 강수 확률 10퍼센트. 누르면 다른 날씨 예시로 바뀝니다\"><div class=\"dw-sky\" aria-hidden=\"true\"><i class=\"dw-cloud dw-cloud-b\"><\/i><i class=\"dw-cloud dw-cloud-a\"><\/i><i class=\"dw-rain\"><\/i><i class=\"dw-rain dw-rain-far\"><\/i><\/div><div class=\"dw-top\" aria-hidden=\"true\"><div class=\"dw-where\"><small>도착지<\/small><b>계원예술대학교<\/b><span>경기도 의왕시 계원대학로 66<\/span><\/div><span class=\"dw-cond\">구름 조금<\/span><\/div><div class=\"dw-bottom\" aria-hidden=\"true\"><div class=\"dw-rainp\"><span>강수 확률<\/span><b>10%<\/b><\/div><div class=\"dw-right\"><b>19°<\/b><\/div><\/div><\/section>", "w": 424, "h": 470, "chain": [{"tag": "div", "id": "viewport", "cls": "", "attrs": []}, {"tag": "div", "id": "device", "cls": "", "attrs": [["data-screen", "driving"], ["data-visual-revision", "113"]]}, {"tag": "main", "id": "content", "cls": "", "attrs": []}, {"tag": "div", "id": "", "cls": "new-stage stage-driving", "attrs": []}, {"tag": "div", "id": "", "cls": "driving-widgets", "attrs": []}]}, "agent": {"html": "<aside id=\"agent-status\" aria-label=\"SERO AI Agent\" data-expanded=\"false\" data-trip=\"false\" data-state=\"resting\" style=\"view-transition-name: sero-agent;\"><button type=\"button\" class=\"agent-summary voice-launcher\" data-voice=\"toggle\" aria-expanded=\"false\" aria-controls=\"voice-layer\"><span class=\"agent-orb-button\"><img src=\"kit/snap-agent-0.png\" class=\"live-snap\" alt=\"\" style=\"display: block; width: 73.6001px; height: 73.6px; object-fit: cover;\"><\/span><span class=\"agent-copy\"><span class=\"agent-name\">SERO AI <span><\/span><\/span><span class=\"agent-message\"><span class=\"agent-message-primary\" data-mx-revealed=\"출발 준비가 됐어요.\">출발 준비가 됐어요.<\/span><span class=\"agent-message-secondary\">목적지를 확인하고 출발해 주세요.<\/span><\/span><\/span><span class=\"agent-accordion\" aria-hidden=\"true\"><svg class=\"icon icon-chevron\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 9.5l6 6 6-6\"><\/path><\/svg><\/span><\/button><div class=\"agent-trip\" hidden=\"\"><div><span>도착 예정<\/span><b>16:08<\/b><\/div><div><span>예상 요금<\/span><b>6,400<small>원<\/small><\/b><\/div><\/div><div id=\"voice-layer\"><\/div><\/aside>", "w": 576, "h": 128, "chain": [{"tag": "div", "id": "viewport", "cls": "", "attrs": []}, {"tag": "div", "id": "device", "cls": "", "attrs": [["data-screen", "start"], ["data-visual-revision", "113"]]}]}};
+const KIT = {"weather": {"html": "<section class=\"drive-widget drive-weather card\" data-kind=\"cloud\" data-action=\"weather-toggle\" role=\"button\" tabindex=\"0\" aria-label=\"도착지 계원예술대학교 날씨, 구름 조금 19도, 강수 확률 10퍼센트. 누르면 다른 날씨 예시로 바뀝니다\"><div class=\"dw-sky\" aria-hidden=\"true\"><i class=\"dw-cloud dw-cloud-b\"><\/i><i class=\"dw-cloud dw-cloud-a\"><\/i><i class=\"dw-rain\"><\/i><i class=\"dw-rain dw-rain-far\"><\/i><\/div><div class=\"dw-top\" aria-hidden=\"true\"><div class=\"dw-where\"><small>도착지<\/small><b>계원예술대학교<\/b><span>경기도 의왕시 계원대학로 66<\/span><\/div><span class=\"dw-cond\">구름 조금<\/span><\/div><div class=\"dw-bottom\" aria-hidden=\"true\"><div class=\"dw-rainp\"><span>강수 확률<\/span><b>10%<\/b><\/div><div class=\"dw-right\"><b>19°<\/b><\/div><\/div><\/section>", "w": 424, "h": 470, "chain": [{"tag": "div", "id": "viewport", "cls": "", "attrs": []}, {"tag": "div", "id": "device", "cls": "", "attrs": [["data-screen", "driving"], ["data-visual-revision", "113"]]}, {"tag": "main", "id": "content", "cls": "", "attrs": []}, {"tag": "div", "id": "", "cls": "new-stage stage-driving", "attrs": []}, {"tag": "div", "id": "", "cls": "driving-widgets", "attrs": []}]}, "trip": {"html": "<section class=\"boarding-map card glass journey-overview\" aria-label=\"목적지와 이동 정보\"><div class=\"journey-main\"><div class=\"boarding-map-view\"><img src=\"kit/snap-trip-0.png\" class=\"live-snap\" alt=\"\" style=\"display: block; width: 576px; height: 307px; object-fit: cover;\"><\/div><div class=\"boarding-map-place\"><svg class=\"icon icon-pinFill\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path class=\"f\" fill-rule=\"evenodd\" d=\"M12 21.4s-7.1-5.6-7.1-11.4a7.1 7.1 0 0 1 14.2 0c0 5.8-7.1 11.4-7.1 11.4ZM12 7.55a2.45 2.45 0 1 0 0 4.9 2.45 2.45 0 1 0 0-4.9Z\"><\/path><\/svg><div><strong>계원예술대학교<\/strong><p>경기도 의왕시 계원대학로 66<\/p><\/div><\/div><\/div><\/section>", "w": 576, "h": 418.39, "chain": [{"tag": "div", "id": "viewport", "cls": "", "attrs": []}, {"tag": "div", "id": "device", "cls": "", "attrs": [["data-screen", "start"], ["data-visual-revision", "113"]]}, {"tag": "main", "id": "content", "cls": "", "attrs": []}, {"tag": "div", "id": "", "cls": "new-stage stage-start", "attrs": []}, {"tag": "div", "id": "", "cls": "panel-stack boarding-island", "attrs": []}], "route": {"w": 576, "h": 307, "pts": [[128, 153], [142.6, 152.1], [155.2, 151.2], [156, 151.2], [170.3, 149.9], [173.5, 150.3], [179.9, 152.6], [180.8, 152.9], [188, 155.7], [189, 156.1], [189.5, 156.2], [192.4, 156.8], [196.6, 158.4], [199.3, 159.3], [217.9, 166], [238, 172.9], [243, 174.6], [248.1, 176.3], [252.1, 177.7], [268.1, 183.1], [275.8, 185.8], [288, 189], [303.7, 194], [308.4, 195.4], [313.9, 196.4], [317.4, 196.8], [344.4, 199.2], [352.6, 200.4], [369.8, 201], [373.9, 201.2], [377.1, 201.4], [395.7, 203], [404, 203.7], [410.7, 205.3], [415.2, 206.8], [423.3, 211.2], [426.2, 212.8], [427, 211.1], [427.6, 209.4], [430.7, 201.9], [433.7, 193], [435.6, 185.7], [436.5, 180.1], [437.6, 170.9], [438.1, 166], [438.5, 162.4], [438.4, 158], [438.3, 153.3], [438.5, 142.8], [439, 140.3], [439.4, 137.7], [439.6, 134.9], [440.5, 133.1], [440.8, 132.5], [441, 132], [441.5, 129.7], [441.9, 127.5], [442, 127.1], [442.4, 125], [442.4, 124.5], [442.5, 119.9], [442.5, 119], [442, 114.1], [441.1, 112.6], [439.4, 111.4], [439.2, 110.7], [440.9, 109.2]]}}, "timeline": {"html": "<section class=\"journey-timeline card glass jt-card\" aria-label=\"이동 경로\"><ol class=\"jt\" aria-label=\"이동 경로\"><li class=\"jt-row jt-past\"><i aria-hidden=\"true\"><\/i><span class=\"jt-label\">출발<\/span><b class=\"jt-name\">인덕원역7번출구<\/b><span class=\"jt-time number\">15:58<\/span><\/li><li class=\"jt-row jt-now\"><i aria-hidden=\"true\"><\/i><span class=\"jt-label\">현재<\/span><b class=\"jt-name\">흥안대로<\/b><span class=\"jt-time number\">지금<\/span><\/li><li class=\"jt-row jt-dest\"><i aria-hidden=\"true\"><\/i><span class=\"jt-label\">목적지<\/span><b class=\"jt-name\">계원예술대학교<\/b><span class=\"jt-time number\"><\/span><\/li><\/ol><\/section>", "w": 576, "h": 205.23, "chain": [{"tag": "div", "id": "viewport", "cls": "", "attrs": []}, {"tag": "div", "id": "device", "cls": "", "attrs": [["data-screen", "driving"], ["data-visual-revision", "113"]]}, {"tag": "main", "id": "content", "cls": "", "attrs": []}, {"tag": "div", "id": "", "cls": "new-stage stage-driving", "attrs": []}, {"tag": "div", "id": "", "cls": "panel-stack journey-stack", "attrs": []}]}, "agent": {"html": "<aside id=\"agent-status\" aria-label=\"SERO AI Agent\" data-expanded=\"false\" data-trip=\"false\" data-state=\"resting\" style=\"view-transition-name: sero-agent;\"><button type=\"button\" class=\"agent-summary voice-launcher\" data-voice=\"toggle\" aria-expanded=\"false\" aria-controls=\"voice-layer\"><span class=\"agent-orb-button\"><img src=\"kit/snap-agent-0.png\" class=\"live-snap\" alt=\"\" style=\"display: block; width: 73.6001px; height: 73.6px; object-fit: cover;\"><\/span><span class=\"agent-copy\"><span class=\"agent-name\">SERO AI <span><\/span><\/span><span class=\"agent-message\"><span class=\"agent-message-primary\" data-mx-revealed=\"출발 준비가 됐어요.\">출발 준비가 됐어요.<\/span><span class=\"agent-message-secondary\">목적지를 확인하고 출발해 주세요.<\/span><\/span><\/span><span class=\"agent-accordion\" aria-hidden=\"true\"><svg class=\"icon icon-chevron\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 9.5l6 6 6-6\"><\/path><\/svg><\/span><\/button><div class=\"agent-trip\" hidden=\"\"><div><span>도착 예정<\/span><b>16:08<\/b><\/div><div><span>예상 요금<\/span><b>6,400<small>원<\/small><\/b><\/div><\/div><div id=\"voice-layer\"><\/div><\/aside>", "w": 576, "h": 128, "chain": [{"tag": "div", "id": "viewport", "cls": "", "attrs": []}, {"tag": "div", "id": "device", "cls": "", "attrs": [["data-screen", "start"], ["data-visual-revision", "113"]]}]}};
 class SeroKit extends HTMLElement {
   connectedCallback() {
     if (this.shadowRoot) return;
